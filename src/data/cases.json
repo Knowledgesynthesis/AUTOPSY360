@@ -1,0 +1,241 @@
+[
+  {
+    "id": "case-001",
+    "title": "Case Study 1: Cardiovascular Death",
+    "scenario": "A 58-year-old individual with history of hypertension found unresponsive at home",
+    "ageRange": "50-60",
+    "clinicalHistory": "History of hypertension (on medication), hyperlipidemia, former smoker (quit 5 years ago). No recent complaints of chest pain. Last seen well evening prior.",
+    "sceneFindings": [
+      "Deceased found in bed in morning by family member",
+      "No signs of struggle or trauma",
+      "Prescription medications present and appear regularly taken",
+      "No alcohol containers or drug paraphernalia",
+      "Scene consistent with natural death"
+    ],
+    "externalExamFindings": [
+      "Well-nourished, well-developed body",
+      "Lividity consistent with position",
+      "No external evidence of trauma",
+      "Surgical scar from prior appendectomy",
+      "No petechiae"
+    ],
+    "internalExamFindings": [
+      "Heart weight 480g (enlarged)",
+      "Severe atherosclerotic coronary artery disease",
+      "Left anterior descending artery 90% stenosis",
+      "Left ventricular hypertrophy",
+      "No acute thrombus identified",
+      "Other organs unremarkable for age"
+    ],
+    "histologyFindings": [
+      {
+        "id": "hist-001-1",
+        "organ": "Heart",
+        "finding": "Cardiomyocyte hypertrophy, interstitial fibrosis",
+        "significance": "Consistent with chronic hypertension",
+        "differentials": ["Hypertensive heart disease", "Ischemic cardiomyopathy"]
+      },
+      {
+        "id": "hist-001-2",
+        "organ": "Coronary arteries",
+        "finding": "Severe atherosclerotic plaque with >75% luminal narrowing",
+        "significance": "Severe coronary artery disease",
+        "differentials": ["Atherosclerotic cardiovascular disease"]
+      }
+    ],
+    "toxicologyResults": [
+      {
+        "id": "tox-001-1",
+        "substance": "Prescription antihypertensive",
+        "level": "therapeutic",
+        "sampleType": "blood",
+        "testMethod": "lc-ms",
+        "interpretation": "Consistent with compliance with prescribed medication",
+        "clinicalContext": "No evidence of overdose or toxic exposure"
+      }
+    ],
+    "causeOfDeath": "Atherosclerotic cardiovascular disease",
+    "mechanismOfDeath": "Cardiac arrhythmia (probable)",
+    "mannerOfDeath": "natural",
+    "contributingFactors": [
+      "Hypertension",
+      "Hyperlipidemia",
+      "Former tobacco use"
+    ],
+    "rationale": "The severe coronary atherosclerosis with significant stenosis, combined with left ventricular hypertrophy and absence of other lethal findings, supports atherosclerotic cardiovascular disease as the cause. The sudden, unexpected nature in the context of severe cardiac disease suggests a fatal arrhythmia as the likely mechanism. No evidence of trauma, toxicity, or suspicious circumstances supports natural manner.",
+    "learningPoints": [
+      "Atherosclerotic cardiovascular disease is a common cause of sudden natural death",
+      "Left ventricular hypertrophy reflects chronic hypertension",
+      "Mechanism (arrhythmia) should not be listed as cause on death certificate",
+      "Absence of acute thrombus doesn't exclude fatal arrhythmia from underlying disease",
+      "Scene investigation supporting natural manner is important contextual information"
+    ]
+  },
+  {
+    "id": "case-002",
+    "title": "Case Study 2: Blunt Force Trauma",
+    "scenario": "A 35-year-old unrestrained driver in single-vehicle collision",
+    "ageRange": "30-40",
+    "clinicalHistory": "No significant past medical history. Unrestrained driver in motor vehicle collision, vehicle left roadway and struck tree. Pronounced dead at scene.",
+    "sceneFindings": [
+      "Single vehicle collision, car vs tree",
+      "Significant front-end damage",
+      "Driver's side airbag deployed",
+      "Victim found in driver's seat, unrestrained",
+      "No skid marks prior to leaving roadway",
+      "Witnesses reported vehicle drifting before leaving road"
+    ],
+    "externalExamFindings": [
+      "Multiple facial abrasions and lacerations",
+      "Patterned abrasion on left chest (steering wheel)",
+      "Bilateral rib fractures palpable",
+      "No seat belt abrasion or contusion",
+      "Deformity of left lower extremity"
+    ],
+    "internalExamFindings": [
+      "Skull fractures, left temporoparietal region",
+      "Subdural hematoma 200mL",
+      "Subarachnoid hemorrhage",
+      "Multiple bilateral rib fractures (ribs 3-8)",
+      "Pulmonary lacerations with hemothorax",
+      "Liver laceration with hemoperitoneum",
+      "Femur fracture, left"
+    ],
+    "histologyFindings": [
+      {
+        "id": "hist-002-1",
+        "organ": "Brain",
+        "finding": "Acute hemorrhage without organization",
+        "significance": "Confirms acute injury",
+        "differentials": ["Acute traumatic brain injury"]
+      },
+      {
+        "id": "hist-002-2",
+        "organ": "Liver",
+        "finding": "Acute laceration with hemorrhage",
+        "significance": "Confirms acute trauma",
+        "differentials": ["Blunt force injury"]
+      }
+    ],
+    "toxicologyResults": [
+      {
+        "id": "tox-002-1",
+        "substance": "Ethanol",
+        "level": "elevated",
+        "sampleType": "blood",
+        "testMethod": "gc-ms",
+        "interpretation": "Blood alcohol concentration 0.18 g/dL (above legal limit for driving)",
+        "clinicalContext": "Significant alcohol intoxication; likely impaired driving"
+      }
+    ],
+    "causeOfDeath": "Multiple blunt force injuries",
+    "mechanismOfDeath": "Not applicable - mechanism not listed on death certificate",
+    "mannerOfDeath": "accident",
+    "contributingFactors": [
+      "Alcohol intoxication",
+      "Lack of restraint use",
+      "Motor vehicle collision"
+    ],
+    "rationale": "Multiple severe blunt force injuries including traumatic brain injury, chest trauma, and abdominal trauma occurred in the context of motor vehicle collision. The unrestrained status contributed to injury severity. Elevated blood alcohol level is significant contributing factor. Single vehicle collision with no evidence of intentional act supports accidental manner.",
+    "learningPoints": [
+      "Multiple injuries should be described comprehensively but summarized in cause statement",
+      "Alcohol intoxication is an important contributory factor",
+      "Absence of seat belt use contributes to injury severity",
+      "Scene investigation provides critical context for manner determination",
+      "Histology confirms vitality and acuity of injuries",
+      "'Multiple blunt force injuries' is appropriate phrasing for cause"
+    ]
+  },
+  {
+    "id": "case-003",
+    "title": "Case Study 3: Toxicology Interpretation",
+    "scenario": "A 42-year-old with chronic pain management found unresponsive",
+    "ageRange": "40-50",
+    "clinicalHistory": "History of chronic back pain with prescribed opioid therapy. History of anxiety disorder. Found unresponsive by family member at home.",
+    "sceneFindings": [
+      "Deceased found on couch",
+      "Multiple prescription bottles present (opioids, benzodiazepines)",
+      "Pill counts roughly consistent with prescribed amounts",
+      "No suicide note",
+      "No evidence of injection drug use paraphernalia",
+      "Empty alcohol bottles present"
+    ],
+    "externalExamFindings": [
+      "No significant external trauma",
+      "Foam cone at mouth and nares",
+      "Dependent lividity appropriate for position",
+      "No needle track marks",
+      "Moderate obesity"
+    ],
+    "internalExamFindings": [
+      "Pulmonary edema and congestion",
+      "Mild hepatic steatosis",
+      "No focal traumatic injuries",
+      "Cardiomegaly (mild)",
+      "No other acute pathology identified"
+    ],
+    "histologyFindings": [
+      {
+        "id": "hist-003-1",
+        "organ": "Lungs",
+        "finding": "Pulmonary edema, congestion",
+        "significance": "Nonspecific finding, can be seen in multiple contexts including drug overdose",
+        "differentials": ["Acute respiratory depression", "Terminal event"]
+      },
+      {
+        "id": "hist-003-2",
+        "organ": "Liver",
+        "finding": "Macrovesicular steatosis, mild",
+        "significance": "Consistent with chronic alcohol use or metabolic syndrome",
+        "differentials": ["Fatty liver disease"]
+      }
+    ],
+    "toxicologyResults": [
+      {
+        "id": "tox-003-1",
+        "substance": "Oxycodone",
+        "level": "elevated",
+        "sampleType": "blood",
+        "testMethod": "lc-ms",
+        "interpretation": "Level above typical therapeutic range but in context of chronic use may represent tolerance",
+        "clinicalContext": "Prescribed medication; chronic user"
+      },
+      {
+        "id": "tox-003-2",
+        "substance": "Alprazolam",
+        "level": "therapeutic",
+        "sampleType": "blood",
+        "testMethod": "lc-ms",
+        "interpretation": "Within therapeutic range",
+        "clinicalContext": "Prescribed medication"
+      },
+      {
+        "id": "tox-003-3",
+        "substance": "Ethanol",
+        "level": "elevated",
+        "sampleType": "blood",
+        "testMethod": "gc-ms",
+        "interpretation": "Blood alcohol 0.15 g/dL - significant intoxication",
+        "clinicalContext": "Not prescribed; synergistic CNS depression with other agents"
+      }
+    ],
+    "causeOfDeath": "Combined drug and alcohol toxicity (oxycodone, alprazolam, ethanol)",
+    "mechanismOfDeath": "Respiratory depression (not listed on certificate)",
+    "mannerOfDeath": "accident",
+    "contributingFactors": [
+      "Chronic pain syndrome",
+      "Prescribed medication use",
+      "Alcohol use"
+    ],
+    "rationale": "The combination of opioid, benzodiazepine, and alcohol creates synergistic central nervous system and respiratory depression. While individual levels might be tolerated separately, the combination is potentially lethal. Absence of suicidal intent evidence, presence of prescribed medications in expected quantities, and scene findings support accidental manner. The pulmonary edema is consistent with respiratory depression.",
+    "learningPoints": [
+      "Polypharmacy, especially CNS depressants, creates synergistic effects",
+      "Individual drug levels must be interpreted in context of combinations",
+      "Therapeutic levels of prescribed medications can be lethal when combined",
+      "Chronic use may create tolerance, complicating interpretation",
+      "Scene investigation provides critical context for manner determination",
+      "Manner is accident when unintentional overdose of prescribed medications",
+      "Must specify all contributory substances in cause of death"
+    ]
+  }
+]

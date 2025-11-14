@@ -1,0 +1,226 @@
+[
+  {
+    "id": "q001",
+    "type": "multiple-choice",
+    "question": "Which of the following is the CORRECT definition of 'cause of death'?",
+    "options": [
+      "The physiological derangement incompatible with life",
+      "The disease or injury that initiated the lethal sequence of events",
+      "The circumstances under which death occurred",
+      "The final pathway leading to cessation of life"
+    ],
+    "correctAnswer": "The disease or injury that initiated the lethal sequence of events",
+    "rationale": "Cause of death is defined as the disease or injury that initiated the sequence of events leading directly to death. This is distinct from mechanism (physiological derangement) and manner (circumstances). Understanding this distinction is fundamental to accurate death certification.",
+    "difficulty": "basic",
+    "topics": ["cause-mechanism-manner", "death-certification"]
+  },
+  {
+    "id": "q002",
+    "type": "multiple-choice",
+    "question": "A laceration is distinguished from an incised wound by which of the following features?",
+    "options": [
+      "Length greater than depth",
+      "Tissue bridging across the wound",
+      "Sharp, clean wound margins",
+      "Uniform wound depth"
+    ],
+    "correctAnswer": "Tissue bridging across the wound",
+    "rationale": "Lacerations result from blunt force trauma and characteristically show tissue bridging (connective tissue strands crossing the wound), irregular edges, and abraded margins. Incised wounds from sharp force have clean edges without tissue bridging, and often show length greater than depth.",
+    "difficulty": "intermediate",
+    "topics": ["injury-patterns", "blunt-force", "sharp-force"]
+  },
+  {
+    "id": "q003",
+    "type": "classification",
+    "question": "Classify the following as CAUSE, MECHANISM, or MANNER: 'Exsanguination'",
+    "options": [
+      "Cause of death",
+      "Mechanism of death",
+      "Manner of death"
+    ],
+    "correctAnswer": "Mechanism of death",
+    "rationale": "Exsanguination (bleeding to death) is a mechanism - the physiological derangement leading to death. It should NOT be listed as cause on a death certificate. Instead, the injury causing the exsanguination (e.g., 'gunshot wound to chest' or 'laceration of femoral artery') should be listed as the cause.",
+    "difficulty": "basic",
+    "topics": ["cause-mechanism-manner"]
+  },
+  {
+    "id": "q004",
+    "type": "multiple-choice",
+    "question": "Which of the following scenarios would MOST appropriately be classified as 'undetermined' manner of death?",
+    "options": [
+      "Single gunshot wound to head with suicide note present",
+      "Motor vehicle collision with elevated blood alcohol",
+      "Skeletal remains with no soft tissue, unknown circumstances",
+      "Myocardial infarction in individual with known coronary disease"
+    ],
+    "correctAnswer": "Skeletal remains with no soft tissue, unknown circumstances",
+    "rationale": "Manner of death is classified as undetermined when there is insufficient information to classify as natural, accident, suicide, or homicide. Skeletal remains without scene context exemplify this. The other scenarios have sufficient information to determine manner: suicide (note present), accident (collision with impairment), and natural (known disease), respectively.",
+    "difficulty": "intermediate",
+    "topics": ["manner-of-death", "death-investigation"]
+  },
+  {
+    "id": "q005",
+    "type": "multiple-choice",
+    "question": "Postmortem redistribution is MOST important to consider when interpreting:",
+    "options": [
+      "Ethanol levels in vitreous humor",
+      "Cardiac blood drug concentrations",
+      "Carbon monoxide in muscle tissue",
+      "Drug levels in urine samples"
+    ],
+    "correctAnswer": "Cardiac blood drug concentrations",
+    "rationale": "Postmortem redistribution refers to movement of drugs from tissues (especially myocardium, liver, lungs) into adjacent blood after death, particularly affecting cardiac blood samples. This can significantly elevate measured concentrations. Peripheral blood is less affected. Vitreous humor and urine are less subject to redistribution, making them more reliable specimens in some contexts.",
+    "difficulty": "advanced",
+    "topics": ["toxicology", "postmortem-changes"]
+  },
+  {
+    "id": "q006",
+    "type": "scenario",
+    "question": "A 45-year-old with diabetes and hypertension dies suddenly. Autopsy shows severe coronary atherosclerosis with 85% stenosis of the left anterior descending artery, no acute thrombus, and left ventricular hypertrophy. What is the MOST appropriate cause of death?",
+    "options": [
+      "Cardiac arrhythmia",
+      "Atherosclerotic cardiovascular disease",
+      "Acute myocardial infarction",
+      "Hypertensive heart disease"
+    ],
+    "correctAnswer": "Atherosclerotic cardiovascular disease",
+    "rationale": "The severe coronary atherosclerosis is the underlying disease process (cause) that initiated the lethal events. 'Cardiac arrhythmia' is a mechanism, not a cause. There is no evidence of acute MI (no thrombus mentioned). While hypertensive changes are present (LVH), the dominant pathology is atherosclerotic disease. Atherosclerotic cardiovascular disease is the appropriate cause; diabetes and hypertension would be contributing conditions.",
+    "difficulty": "intermediate",
+    "topics": ["cause-of-death", "cardiovascular-pathology"]
+  },
+  {
+    "id": "q007",
+    "type": "multiple-choice",
+    "question": "Which finding would be MOST helpful in distinguishing a contact gunshot wound from a distant gunshot wound?",
+    "options": [
+      "Abrasion collar around wound",
+      "Soot within the wound track",
+      "Size of entrance defect",
+      "Exit wound characteristics"
+    ],
+    "correctAnswer": "Soot within the wound track",
+    "rationale": "Contact wounds show soot deposition within the wound track and underlying tissues because combustion products are driven into the wound. Distant wounds do not show soot (it doesn't travel that far). Abrasion collars are present in both. Entrance defect size doesn't reliably indicate range. Exit wounds don't help determine entrance wound range.",
+    "difficulty": "intermediate",
+    "topics": ["firearm-injuries", "injury-patterns"]
+  },
+  {
+    "id": "q008",
+    "type": "multiple-choice",
+    "question": "In toxicology, confirmatory testing is typically performed using:",
+    "options": [
+      "Immunoassays",
+      "Color reagent tests",
+      "Gas chromatography-mass spectrometry (GC-MS)",
+      "Thin layer chromatography"
+    ],
+    "correctAnswer": "Gas chromatography-mass spectrometry (GC-MS)",
+    "rationale": "Confirmatory testing requires definitive identification and quantification of specific substances. GC-MS (or LC-MS) provides this specificity through mass spectral identification. Immunoassays are screening tests that detect drug classes but lack specificity. Color tests and TLC are presumptive. Only mass spectrometry-based methods provide legally defensible confirmation.",
+    "difficulty": "intermediate",
+    "topics": ["toxicology", "forensic-chemistry"]
+  },
+  {
+    "id": "q009",
+    "type": "scenario",
+    "question": "A 3-year-old child dies with subdural hematomas of different ages, multiple healing rib fractures, and retinal hemorrhages. Scene investigation reveals inconsistent caregiver histories. What is the MOST likely manner of death?",
+    "options": [
+      "Natural",
+      "Accident",
+      "Homicide",
+      "Undetermined"
+    ],
+    "correctAnswer": "Homicide",
+    "rationale": "Multiple injuries of different ages, injuries inconsistent with accidental mechanisms (subdural hematomas, multiple healing rib fractures), retinal hemorrhages, and inconsistent histories are classic findings concerning for non-accidental trauma (child abuse). This constellation of findings in a young child typically indicates homicide manner. This requires full investigation including scene, social services, and clinical context.",
+    "difficulty": "advanced",
+    "topics": ["manner-of-death", "pediatric-forensics", "injury-patterns"]
+  },
+  {
+    "id": "q010",
+    "type": "multiple-choice",
+    "question": "Chain of custody documentation is MOST critical for:",
+    "options": [
+      "Maintaining evidence integrity and legal admissibility",
+      "Preventing contamination of biological samples",
+      "Ensuring proper storage temperature",
+      "Facilitating insurance claim processing"
+    ],
+    "correctAnswer": "Maintaining evidence integrity and legal admissibility",
+    "rationale": "Chain of custody documents who handled evidence, when, and how it was transferred and stored. This creates an unbroken record ensuring evidence integrity and is essential for legal admissibility in court proceedings. While it may indirectly relate to contamination prevention, the primary legal purpose is documenting custody. Proper storage and insurance are separate considerations.",
+    "difficulty": "basic",
+    "topics": ["legal-procedures", "evidence-handling"]
+  },
+  {
+    "id": "q011",
+    "type": "ordering",
+    "question": "Arrange the following in the correct sequence for death investigation workflow:",
+    "options": [
+      "Scene investigation → External examination → Internal examination → Ancillary studies → Final diagnosis",
+      "External examination → Scene investigation → Internal examination → Ancillary studies → Final diagnosis",
+      "Internal examination → External examination → Scene investigation → Final diagnosis → Ancillary studies",
+      "Scene investigation → Ancillary studies → External examination → Internal examination → Final diagnosis"
+    ],
+    "correctAnswer": "Scene investigation → External examination → Internal examination → Ancillary studies → Final diagnosis",
+    "rationale": "Proper workflow begins with scene investigation (provides context), followed by external examination (body surfaces), internal examination (organs), ancillary studies (toxicology, histology, etc.), and finally synthesis into final diagnosis. Each step builds on the previous, and findings from earlier steps inform later examination. Scene must precede autopsy to preserve evidence and context.",
+    "difficulty": "basic",
+    "topics": ["autopsy-procedure", "death-investigation"]
+  },
+  {
+    "id": "q012",
+    "type": "multiple-choice",
+    "question": "Livor mortis (lividity) becomes 'fixed' approximately how long after death?",
+    "options": [
+      "30-60 minutes",
+      "2-4 hours",
+      "8-12 hours",
+      "24-36 hours"
+    ],
+    "correctAnswer": "8-12 hours",
+    "rationale": "Livor mortis begins developing within 30 minutes of death as blood pools in dependent areas due to gravity. It becomes 'fixed' (does not blanch with pressure and does not shift with body repositioning) after approximately 8-12 hours. This is useful for postmortem interval estimation and can sometimes indicate if a body was moved after death.",
+    "difficulty": "intermediate",
+    "topics": ["postmortem-changes", "death-investigation"]
+  },
+  {
+    "id": "q013",
+    "type": "scenario",
+    "question": "Autopsy reveals a 2cm horizontal ligature mark around the entire circumference of the neck at the level of the thyroid cartilage. Internal examination shows fracture of the hyoid bone and thyroid cartilage with adjacent hemorrhage. These findings are MOST consistent with:",
+    "options": [
+      "Hanging",
+      "Manual strangulation",
+      "Ligature strangulation",
+      "Positional asphyxia"
+    ],
+    "correctAnswer": "Ligature strangulation",
+    "rationale": "The horizontal, circumferential ligature mark with internal neck injuries (hyoid and thyroid cartilage fractures with hemorrhage) indicates ligature strangulation. Hanging typically shows an inverted V-shaped mark that is higher posteriorly and may be incomplete. Manual strangulation shows fingernail abrasions or contusions, not a ligature mark. This distinction is critical for manner determination.",
+    "difficulty": "advanced",
+    "topics": ["asphyxia", "injury-patterns", "manner-of-death"]
+  },
+  {
+    "id": "q014",
+    "type": "multiple-choice",
+    "question": "On a death certificate, Part I is used to record:",
+    "options": [
+      "Manner of death only",
+      "The causal sequence leading to death",
+      "Contributing conditions not directly causing death",
+      "Mechanism of death"
+    ],
+    "correctAnswer": "The causal sequence leading to death",
+    "rationale": "Part I of the death certificate records the causal sequence: immediate cause (line a), intermediate causes (lines b, c), and underlying cause (line d). The underlying cause is what started the chain of events. Part II is for other significant contributing conditions. Manner is a separate checkbox. Mechanisms should not be used as causes on certificates.",
+    "difficulty": "basic",
+    "topics": ["death-certification", "cause-of-death"]
+  },
+  {
+    "id": "q015",
+    "type": "multiple-choice",
+    "question": "Petechiae (pinpoint hemorrhages) in the conjunctivae and facial skin may be seen in asphyxial deaths. However, petechiae are:",
+    "options": [
+      "Pathognomonic (diagnostic) for asphyxia",
+      "Never seen in non-asphyxial deaths",
+      "Nonspecific and must be interpreted in full context",
+      "Only significant if also present in internal organs"
+    ],
+    "correctAnswer": "Nonspecific and must be interpreted in full context",
+    "rationale": "While petechiae can be associated with asphyxial deaths (particularly those involving neck compression or increased intrathoracic pressure), they are nonspecific. They can occur in many other contexts including terminal resuscitation, certain natural diseases, and even normal deaths. Petechiae alone do not diagnose asphyxia - full scene, autopsy, and contextual interpretation is required. Overreliance on petechiae has led to misclassifications.",
+    "difficulty": "advanced",
+    "topics": ["asphyxia", "injury-interpretation", "forensic-reasoning"]
+  }
+]

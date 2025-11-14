@@ -1,0 +1,130 @@
+[
+  {
+    "id": "death-investigation",
+    "title": "Death Investigation Process",
+    "description": "Learn the systematic approach to death scene investigation, evidence handling, and chain of custody",
+    "icon": "MapPin",
+    "path": "/death-scene",
+    "estimatedTime": "45 minutes",
+    "difficulty": "beginner",
+    "prerequisites": [],
+    "learningObjectives": [
+      "Describe the role of medicolegal death investigators",
+      "Explain proper scene documentation procedures",
+      "Understand chain of custody principles",
+      "Recognize key scene findings that inform autopsy examination"
+    ]
+  },
+  {
+    "id": "cause-mechanism-manner",
+    "title": "Cause vs Mechanism vs Manner of Death",
+    "description": "Master the critical distinctions between cause, mechanism, and manner of death",
+    "icon": "ActivitySquare",
+    "path": "/cause-mechanism-manner",
+    "estimatedTime": "30 minutes",
+    "difficulty": "beginner",
+    "prerequisites": [],
+    "learningObjectives": [
+      "Define and differentiate cause, mechanism, and manner of death",
+      "Classify manner of death correctly in various scenarios",
+      "Avoid common misconceptions and errors",
+      "Apply definitions to synthetic case examples"
+    ]
+  },
+  {
+    "id": "injury-patterns",
+    "title": "Injury Pattern Recognition",
+    "description": "Identify and characterize different types of traumatic injuries",
+    "icon": "Syringe",
+    "path": "/injury-patterns",
+    "estimatedTime": "60 minutes",
+    "difficulty": "intermediate",
+    "prerequisites": ["death-investigation"],
+    "learningObjectives": [
+      "Recognize patterns of blunt force trauma",
+      "Distinguish sharp force from blunt force injuries",
+      "Describe asphyxial injury patterns",
+      "Understand firearm injury characteristics",
+      "Identify thermal injury patterns"
+    ]
+  },
+  {
+    "id": "toxicology",
+    "title": "Toxicology Interpretation",
+    "description": "Understand toxicology testing methods and interpretation principles",
+    "icon": "FlaskConical",
+    "path": "/toxicology",
+    "estimatedTime": "50 minutes",
+    "difficulty": "intermediate",
+    "prerequisites": ["death-investigation"],
+    "learningObjectives": [
+      "Describe immunoassay vs confirmatory testing",
+      "Understand postmortem redistribution concepts",
+      "Interpret toxicology levels in clinical context",
+      "Recognize limitations of toxicology testing"
+    ]
+  },
+  {
+    "id": "report-builder",
+    "title": "Autopsy Report Builder",
+    "description": "Practice creating structured, comprehensive autopsy reports",
+    "icon": "FileText",
+    "path": "/report-builder",
+    "estimatedTime": "40 minutes",
+    "difficulty": "intermediate",
+    "prerequisites": ["cause-mechanism-manner", "injury-patterns"],
+    "learningObjectives": [
+      "Structure an autopsy report following NAME standards",
+      "Document findings systematically",
+      "Formulate appropriate conclusions",
+      "Ensure medicolegal documentation completeness"
+    ]
+  },
+  {
+    "id": "death-certificate",
+    "title": "Death Certificate Simulator",
+    "description": "Learn to complete death certificates accurately and legally",
+    "icon": "ScrollText",
+    "path": "/death-certificate",
+    "estimatedTime": "35 minutes",
+    "difficulty": "beginner",
+    "prerequisites": ["cause-mechanism-manner"],
+    "learningObjectives": [
+      "Complete Part I and Part II of death certificates",
+      "Sequence causes correctly",
+      "Differentiate immediate from underlying causes",
+      "Understand legal and public health implications"
+    ]
+  },
+  {
+    "id": "integrated-cases",
+    "title": "Integrated Case Studies",
+    "description": "Apply knowledge to complete synthetic autopsy scenarios",
+    "icon": "Briefcase",
+    "path": "/cases",
+    "estimatedTime": "90 minutes",
+    "difficulty": "advanced",
+    "prerequisites": ["cause-mechanism-manner", "injury-patterns", "toxicology"],
+    "learningObjectives": [
+      "Integrate scene findings with autopsy results",
+      "Apply forensic reasoning systematically",
+      "Formulate complete cause and manner determinations",
+      "Recognize common pitfalls and artifacts"
+    ]
+  },
+  {
+    "id": "assessment",
+    "title": "Knowledge Assessment",
+    "description": "Test your understanding with scenario-based questions",
+    "icon": "ClipboardCheck",
+    "path": "/assessment",
+    "estimatedTime": "45 minutes",
+    "difficulty": "intermediate",
+    "prerequisites": [],
+    "learningObjectives": [
+      "Demonstrate understanding of core concepts",
+      "Apply knowledge to novel scenarios",
+      "Identify areas for further study"
+    ]
+  }
+]
