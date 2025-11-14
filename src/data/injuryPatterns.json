@@ -1,0 +1,161 @@
+[
+  {
+    "id": "abrasion",
+    "type": "blunt",
+    "name": "Abrasion",
+    "description": "Scraping or rubbing away of superficial skin layers caused by friction against a rough surface",
+    "characteristics": [
+      "Superficial injury to epidermis",
+      "May show directionality",
+      "Often shows pattern of causative object",
+      "Scab formation during healing",
+      "No bleeding if purely epidermal"
+    ],
+    "differentialFeatures": [
+      "Distinguished from incised wounds by irregular edges and superficial depth",
+      "No tissue bridging (unlike lacerations)",
+      "Pattern may indicate object or surface characteristics"
+    ],
+    "clinicalSignificance": "Indicates contact with surface; pattern may suggest mechanism; can help reconstruct events"
+  },
+  {
+    "id": "contusion",
+    "type": "blunt",
+    "name": "Contusion (Bruise)",
+    "description": "Hemorrhage into soft tissue caused by blunt force trauma with rupture of blood vessels",
+    "characteristics": [
+      "Intact overlying skin",
+      "Hemorrhage into subcutaneous tissue",
+      "Color changes with age (red → purple → green → yellow)",
+      "May show pattern of impacting object",
+      "Size depends on force and tissue vascularity"
+    ],
+    "differentialFeatures": [
+      "No skin break (vs abrasion/laceration)",
+      "Color evolution can suggest timing (with caution)",
+      "Deep contusions may not be visible externally",
+      "Pattern contusions suggest specific objects"
+    ],
+    "clinicalSignificance": "Documents blunt force; pattern may identify weapon; aging is imprecise but can suggest relative timing"
+  },
+  {
+    "id": "laceration",
+    "type": "blunt",
+    "name": "Laceration",
+    "description": "Splitting or tearing of tissue caused by blunt force, typically over bony prominences",
+    "characteristics": [
+      "Irregular wound edges",
+      "Tissue bridging across wound",
+      "Abraded wound margins",
+      "Hair shafts may cross wound",
+      "Crushing of wound edges"
+    ],
+    "differentialFeatures": [
+      "Irregular edges vs sharp incised wounds",
+      "Tissue bridging present (absent in sharp force)",
+      "Abraded margins (not seen in sharp force)",
+      "Often over bony areas"
+    ],
+    "clinicalSignificance": "Indicates significant blunt force; location over bone suggests impact site; distinguish from sharp force injury"
+  },
+  {
+    "id": "incised-wound",
+    "type": "sharp",
+    "name": "Incised Wound",
+    "description": "Cut produced by sharp-edged object where length exceeds depth",
+    "characteristics": [
+      "Clean, sharp edges",
+      "No tissue bridging",
+      "No abraded margins",
+      "Length greater than depth",
+      "May have 'tailing' at ends"
+    ],
+    "differentialFeatures": [
+      "Clean edges vs irregular laceration edges",
+      "No tissue bridging (present in lacerations)",
+      "No abrasion (seen in lacerations)",
+      "Depth typically uniform"
+    ],
+    "clinicalSignificance": "Indicates sharp force; depth and location determine lethality; pattern may suggest weapon characteristics"
+  },
+  {
+    "id": "stab-wound",
+    "type": "sharp",
+    "name": "Stab Wound",
+    "description": "Penetrating sharp force injury where depth exceeds width or length",
+    "characteristics": [
+      "Depth exceeds surface dimensions",
+      "May have squared or pointed ends",
+      "Track through tissues",
+      "External appearance may not reflect depth",
+      "Single-edged vs double-edged characteristics"
+    ],
+    "differentialFeatures": [
+      "Depth greater than length (vs incised wounds)",
+      "May show single vs double-edged pattern",
+      "Track direction important",
+      "Gaping affected by tissue tension"
+    ],
+    "clinicalSignificance": "Depth and trajectory critical for organ injury assessment; wound characteristics may suggest weapon; number and pattern inform manner"
+  },
+  {
+    "id": "entrance-gunshot",
+    "type": "firearm",
+    "name": "Gunshot Entrance Wound",
+    "description": "Wound created by projectile entering body. Characteristics vary by range, caliber, and intermediate targets",
+    "characteristics": [
+      "Contact: muzzle imprint, soot in wound, stellate tears",
+      "Near contact: soot around wound",
+      "Intermediate: powder stippling/tattooing",
+      "Distant: simple hole with abrasion collar",
+      "Abrasion collar typically present"
+    ],
+    "differentialFeatures": [
+      "Contact wounds show soot in wound, possible stellate pattern",
+      "Intermediate range shows stippling (cannot be wiped away)",
+      "Distant shows only defect and abrasion collar",
+      "Size doesn't reliably indicate caliber"
+    ],
+    "clinicalSignificance": "Range determination critical for reconstruction; contact wounds may suggest suicide or close homicide; pattern analysis requires careful examination"
+  },
+  {
+    "id": "ligature-mark",
+    "type": "asphyxial",
+    "name": "Ligature Mark",
+    "description": "Patterned abrasion or impression caused by constricting band around neck",
+    "characteristics": [
+      "Circumferential or partial mark around neck",
+      "May show pattern of ligature material",
+      "Horizontal in strangulation",
+      "Inverted V in hanging (higher posteriorly)",
+      "Depth and prominence vary"
+    ],
+    "differentialFeatures": [
+      "Horizontal and complete: strangulation",
+      "Inverted V, incomplete: hanging",
+      "Pattern may identify ligature type",
+      "Associated findings: petechiae, internal neck injury"
+    ],
+    "clinicalSignificance": "Pattern and orientation help determine mechanism; complete autopsy with internal neck dissection required; context critical for manner determination"
+  },
+  {
+    "id": "thermal-burn",
+    "type": "thermal",
+    "name": "Thermal Burn",
+    "description": "Tissue damage from heat exposure. Patterns may suggest circumstances",
+    "characteristics": [
+      "First degree: erythema only",
+      "Second degree: blistering",
+      "Third degree: full thickness, charring",
+      "Pattern may show splash vs immersion vs contact",
+      "Distribution important for interpretation"
+    ],
+    "differentialFeatures": [
+      "Splash: irregular pattern with directionality",
+      "Immersion: sharp demarcation, stocking/glove pattern",
+      "Contact: pattern of hot object",
+      "Degree indicates temperature/duration"
+    ],
+    "clinicalSignificance": "Pattern analysis critical for accident vs inflicted determination; distribution suggests circumstances; histology confirms vitality"
+  }
+]

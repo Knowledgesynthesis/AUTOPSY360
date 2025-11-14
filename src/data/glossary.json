@@ -1,0 +1,166 @@
+[
+  {
+    "id": "cause-of-death",
+    "term": "Cause of Death",
+    "definition": "The disease or injury that initiated the sequence of events leading directly to death. This is distinguished from mechanism and manner of death.",
+    "category": "legal",
+    "relatedTerms": ["mechanism-of-death", "manner-of-death"],
+    "examples": [
+      "Gunshot wound to the head",
+      "Atherosclerotic cardiovascular disease",
+      "Blunt force head trauma"
+    ]
+  },
+  {
+    "id": "mechanism-of-death",
+    "term": "Mechanism of Death",
+    "definition": "The physiological derangement or biochemical disturbance produced by the cause of death that is incompatible with life. Not to be listed on death certificates.",
+    "category": "legal",
+    "relatedTerms": ["cause-of-death"],
+    "examples": [
+      "Exsanguination",
+      "Cardiac arrhythmia",
+      "Respiratory failure"
+    ]
+  },
+  {
+    "id": "manner-of-death",
+    "term": "Manner of Death",
+    "definition": "The circumstances surrounding the death, classified as natural, accident, suicide, homicide, or undetermined. This is a medicolegal classification, not a medical diagnosis.",
+    "category": "legal",
+    "relatedTerms": ["cause-of-death"],
+    "examples": [
+      "Natural: death from disease processes",
+      "Accident: unintentional injury",
+      "Suicide: self-inflicted injury with intent to die",
+      "Homicide: death at the hands of another",
+      "Undetermined: insufficient information"
+    ]
+  },
+  {
+    "id": "postmortem-interval",
+    "term": "Postmortem Interval (PMI)",
+    "definition": "The time elapsed since death occurred. Estimated using various indicators including rigor mortis, livor mortis, algor mortis, and decomposition changes.",
+    "category": "pathology",
+    "relatedTerms": ["rigor-mortis", "livor-mortis", "algor-mortis"]
+  },
+  {
+    "id": "rigor-mortis",
+    "term": "Rigor Mortis",
+    "definition": "Postmortem stiffening of muscles due to depletion of ATP and accumulation of lactic acid. Typically begins 2-4 hours after death, peaks at 12 hours, and resolves by 36-48 hours.",
+    "category": "pathology",
+    "relatedTerms": ["postmortem-interval", "livor-mortis"]
+  },
+  {
+    "id": "livor-mortis",
+    "term": "Livor Mortis (Lividity)",
+    "definition": "Postmortem pooling of blood in dependent areas due to gravity. Begins within 30 minutes of death, becomes fixed after 8-12 hours. Purple-red discoloration of skin.",
+    "category": "pathology",
+    "relatedTerms": ["postmortem-interval", "rigor-mortis"]
+  },
+  {
+    "id": "algor-mortis",
+    "term": "Algor Mortis",
+    "definition": "Postmortem cooling of the body. Generally, body temperature decreases approximately 1-1.5°F per hour, though rate varies with environmental conditions.",
+    "category": "pathology",
+    "relatedTerms": ["postmortem-interval"]
+  },
+  {
+    "id": "abrasion",
+    "term": "Abrasion",
+    "definition": "A scraping or rubbing away of the superficial layers of skin by friction against a rough surface. A type of blunt force injury.",
+    "category": "pathology",
+    "relatedTerms": ["contusion", "laceration", "blunt-force-trauma"]
+  },
+  {
+    "id": "contusion",
+    "term": "Contusion",
+    "definition": "A bruise caused by blunt force trauma resulting in hemorrhage into soft tissues without disruption of skin. Caused by rupture of blood vessels.",
+    "category": "pathology",
+    "relatedTerms": ["abrasion", "laceration", "blunt-force-trauma"]
+  },
+  {
+    "id": "laceration",
+    "term": "Laceration",
+    "definition": "A tear or split in tissue caused by blunt force trauma. Distinguished from incised wounds (sharp force) by irregular edges, tissue bridging, and abrasion of wound margins.",
+    "category": "pathology",
+    "relatedTerms": ["incised-wound", "blunt-force-trauma"]
+  },
+  {
+    "id": "incised-wound",
+    "term": "Incised Wound",
+    "definition": "A cut produced by a sharp object. Characterized by clean edges, lack of tissue bridging, and length greater than depth. A type of sharp force injury.",
+    "category": "pathology",
+    "relatedTerms": ["laceration", "stab-wound", "sharp-force-trauma"]
+  },
+  {
+    "id": "stab-wound",
+    "term": "Stab Wound",
+    "definition": "A penetrating sharp force injury where depth exceeds length or width. Caused by pointed instruments.",
+    "category": "pathology",
+    "relatedTerms": ["incised-wound", "sharp-force-trauma"]
+  },
+  {
+    "id": "petechiae",
+    "term": "Petechiae",
+    "definition": "Pinpoint hemorrhages in skin, conjunctiva, or serosal surfaces. Can be associated with asphyxia, though not specific. Must be interpreted in context.",
+    "category": "pathology",
+    "relatedTerms": ["asphyxia"]
+  },
+  {
+    "id": "asphyxia",
+    "term": "Asphyxia",
+    "definition": "Impaired oxygen delivery to tissues. Can result from various mechanisms including obstruction, compression, chemical interference, or environmental oxygen depletion.",
+    "category": "pathology",
+    "relatedTerms": ["petechiae"]
+  },
+  {
+    "id": "chain-of-custody",
+    "term": "Chain of Custody",
+    "definition": "Documentation of the chronological handling, transfer, and location of physical evidence. Critical for maintaining evidence integrity and admissibility in legal proceedings.",
+    "category": "legal",
+    "relatedTerms": ["evidence-handling"]
+  },
+  {
+    "id": "toxicology-screening",
+    "term": "Toxicology Screening",
+    "definition": "Initial testing using immunoassays to detect broad classes of substances. Presumptive results that require confirmatory testing for legal purposes.",
+    "category": "toxicology",
+    "relatedTerms": ["confirmatory-testing", "gc-ms"]
+  },
+  {
+    "id": "confirmatory-testing",
+    "term": "Confirmatory Testing",
+    "definition": "Definitive testing using methods like GC-MS or LC-MS to identify and quantify specific substances. Required to confirm screening results.",
+    "category": "toxicology",
+    "relatedTerms": ["toxicology-screening", "gc-ms", "lc-ms"]
+  },
+  {
+    "id": "gc-ms",
+    "term": "GC-MS (Gas Chromatography-Mass Spectrometry)",
+    "definition": "Analytical technique combining gas chromatography and mass spectrometry for identification and quantification of volatile and semi-volatile compounds in toxicology.",
+    "category": "toxicology",
+    "relatedTerms": ["confirmatory-testing", "lc-ms"]
+  },
+  {
+    "id": "lc-ms",
+    "term": "LC-MS (Liquid Chromatography-Mass Spectrometry)",
+    "definition": "Analytical technique for identification and quantification of non-volatile compounds. Commonly used for drug analysis in forensic toxicology.",
+    "category": "toxicology",
+    "relatedTerms": ["confirmatory-testing", "gc-ms"]
+  },
+  {
+    "id": "postmortem-redistribution",
+    "term": "Postmortem Redistribution",
+    "definition": "Movement of drugs from tissues into blood after death, potentially altering measured drug concentrations. Critical consideration in toxicology interpretation.",
+    "category": "toxicology",
+    "relatedTerms": ["toxicology-interpretation"]
+  },
+  {
+    "id": "name-standards",
+    "term": "NAME Standards",
+    "definition": "National Association of Medical Examiners standards for autopsy performance, documentation, and death investigation. Represent best practices in forensic pathology.",
+    "category": "procedure",
+    "relatedTerms": ["autopsy-protocol"]
+  }
+]
